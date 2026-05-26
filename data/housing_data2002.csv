@@ -1,0 +1,4 @@
+url,id,Lon,Lat,Com._id,tradeTime,DOM,followers,totalPrice,price_per_sq,square,livingRoom,drawingRoom,kitchen,bathRoom,buildingType_codes,buildingType,constructionTime,renovationCondition_code,renovationCondition,buildingStructure,ladderRatio,elevator_code,elevator,fiveYearsProperty_code,fiveYearsProperty,subway,subway_code
+https://bj.lianjia.com/chengjiao/BJCY84582560.html,BJCY84582560,116.603501,39.919667,1111030000000.0,2002-07-10,,0,186.0,14210,130.9,3,1,1,2,1.0,Tower,2001,1,other,6,0.333,1.0,yes,0.0,no,yes,1.0
+https://bj.lianjia.com/chengjiao/BJCY84594947.html,BJCY84594947,116.482331,40.014156,1111030000000.0,2002-07-06,,0,325.0,27041,120.19,3,1,1,1,1.0,Tower,2002,1,other,6,0.25,1.0,yes,1.0,yes,yes,1.0
+https://bj.lianjia.com/chengjiao/BJCP84309432.html,BJCP84309432,116.386555,40.0865,1111030000000.0,2002-06-01,,0,152.5,17053,89.43,2,2,1,1,4.0,plate,2009,1,other,6,0.333,1.0,yes,0.0,no,no,0.0
